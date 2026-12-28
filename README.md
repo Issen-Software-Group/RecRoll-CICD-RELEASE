@@ -5,7 +5,7 @@
 **Rolling sampler, retrospective audio recorder & companion wavetable/granular synthesizer.**<br>
 Never lose a take you did not know you were recording.
 
-[![Latest Release](https://img.shields.io/github/v/release/AA-EION/RecRoll-CICD-RELEASE?label=Latest%20Release&color=0f172a)](../../releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/Issen-Software-Group/RecRoll-CICD-RELEASE?label=Latest%20Release&color=0f172a)](../../releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%2010%2F11%20%7C%20macOS%2011%2B%20%7C%20Linux-16a34a)](#installers)
 [![Formats](https://img.shields.io/badge/Formats-VST3%20%7C%20AU%20%7C%20CLAP%20%7C%20AAX%20%7C%20Standalone-ea580c)](#supported-formats)
 [![License](https://img.shields.io/badge/License-Proprietary-64748b)](https://eionstudios.com)
