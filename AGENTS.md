@@ -89,7 +89,7 @@ private product repository, then uploaded by hand.
 ## Who reads `release-manifest.json`
 
 - **The plug-ins' update check** reads
-  `https://github.com/AA-EION/<this-repository>/releases/latest/download/release-manifest.json`,
+  `https://github.com/Issen-Software-Group/<this-repository>/releases/latest/download/release-manifest.json`,
   compares `version` with its own and, when it is newer, sends the user to
   **https://plugins.eionstudios.com** to download it. The plug-ins never
   download installers from GitHub themselves. A release marked *latest* must
@@ -104,7 +104,7 @@ The fields are those of schema 2 (`schemaVersion`, `product`, `name`,
 `changelog.es`, `artifacts[]` with `file`, `platform`, `arch`, `kind`, `size`,
 `sha256`, `minimumSystem`, `formats`, and `install`). The contract is
 `shared/schema/release-manifest.schema.json` in
-`AA-EION/EION-STUDIOS-PLUGIN-LAUNCHER`.
+`Issen-Software-Group/EION-STUDIOS-PLUGIN-LAUNCHER`.
 
 `.github/workflows/release-manifest.yml` re-checks every release when it is
 published or edited, and fails when the manifest is missing or out of date.
